@@ -1,0 +1,26 @@
+### Works with the VS Code "REST Client" extension. In Postman, copy the method, URL and body.
+GET http://localhost:3000/api/tickets
+
+### Create
+POST http://localhost:3000/api/tickets
+Content-Type: application/json
+
+{ "customer": "Ravi", "issue": "Payment failed" }
+
+### Read one
+GET http://localhost:3000/api/tickets/2
+
+### Update
+PUT http://localhost:3000/api/tickets/2
+Content-Type: application/json
+
+{ "status": "Closed" }
+
+### Missing field (400)
+POST http://localhost:3000/api/tickets
+Content-Type: application/json
+
+{ "customer": "Ravi" }
+
+### Delete
+DELETE http://localhost:3000/api/tickets/2
