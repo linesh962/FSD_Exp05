@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Support REST API
 
 ## Run
@@ -21,3 +22,7 @@ The server runs at http://localhost:3000.
 | DELETE | /api/tickets/:id | - | 200 |
 
 Status values: Open, In Progress, Closed. Data is held in memory.
+=======
+# FSD_Exp05
+support_api
+>>>>>>> 10d64dd7bc0f604f8bee296366a09ae6d4e94fe9
